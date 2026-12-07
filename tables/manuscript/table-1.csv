@@ -1,0 +1,5 @@
+Study,Design,Matched comparison,Outcomes and benchmarks
+1. Agent choice,One LLM configuration; four mandates and two completion targets.,Identical contract pairs across mandates and targets; fresh decision episodes.,"Choice switches, repetition, held-out prediction, and evidence of monetary tradeoffs."
+2. Payment competition,Three LLM configurations; three mandates; unlabeled payment offers.,Identical offers across model–mandate conditions and display orders.,"Choice and prediction, identifiable WTP, conditional payment-service scenarios."
+3. Delegated authority,One LLM configuration; two fixed-preference operators; 48 matched families of 12 purchases.,Five governance arrangements; tradeoff arises once or six times per sequence.,"Purchase loss against the specified operator valuation, review counts, and rule costs."
+4. Adaptive delegation,One main LLM configuration; fixed and forming operators; 60 matched families of 12 purchases.,Three governance arrangements; opening premium order; common later offers.,"Choices at equal authority, consultation and rule reuse, point or bounded loss, break-even review costs."

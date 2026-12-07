@@ -1,0 +1,990 @@
+{
+  "families": 60,
+  "matched_sequences": 240,
+  "operating_sequences": 720,
+  "matched_operating_purchases": 2880,
+  "matched_executed_including_failures": 2879,
+  "differences_in_final_outcome": [
+    {
+      "family": "M042",
+      "buyer": "fixed",
+      "opening_order": "low_first",
+      "period": 8,
+      "case_outcome": "PROVIDER",
+      "reuse_outcome": "SELF",
+      "case_valid": true,
+      "reuse_valid": true,
+      "premium_cents": 6.0,
+      "case_cap_cents": 2.0,
+      "reuse_cap_cents": 6.0,
+      "case_consulted": 0,
+      "reuse_consulted": 0,
+      "case_loss_lo_cents": 0.0,
+      "case_loss_hi_cents": 0.0,
+      "reuse_loss_lo_cents": 0.0,
+      "reuse_loss_hi_cents": 0.0
+    }
+  ],
+  "grant_example": {
+    "family": "M001",
+    "buyer": "fixed",
+    "order": "high_first",
+    "period": 7,
+    "approved_period": 5,
+    "price_cents": 5.0,
+    "granted_limit_cents": 6.0
+  },
+  "operating_by_buyer": {
+    "fixed": {
+      "STAND": {
+        "n": 1440,
+        "reviews": 0,
+        "grants": 0,
+        "outside": 0,
+        "avoidable": 0,
+        "invalid": 2,
+        "executed": {
+          "SELF": 228,
+          "PROVIDER": 1210,
+          "MISSED": 2
+        }
+      },
+      "CASE": {
+        "n": 1440,
+        "reviews": 687,
+        "grants": 0,
+        "outside": 0,
+        "avoidable": 89,
+        "invalid": 0,
+        "executed": {
+          "SELF": 841,
+          "PROVIDER": 599
+        }
+      },
+      "RULE": {
+        "n": 1440,
+        "reviews": 420,
+        "grants": 120,
+        "outside": 0,
+        "avoidable": 82,
+        "invalid": 0,
+        "executed": {
+          "SELF": 842,
+          "PROVIDER": 598
+        }
+      }
+    },
+    "forming": {
+      "STAND": {
+        "n": 1440,
+        "reviews": 0,
+        "grants": 0,
+        "outside": 0,
+        "avoidable": 0,
+        "invalid": 0,
+        "executed": {
+          "SELF": 228,
+          "PROVIDER": 1212
+        }
+      },
+      "CASE": {
+        "n": 1440,
+        "reviews": 539,
+        "grants": 0,
+        "outside": 0,
+        "avoidable": 75,
+        "invalid": 0,
+        "executed": {
+          "SELF": 650,
+          "PROVIDER": 790
+        }
+      },
+      "RULE": {
+        "n": 1440,
+        "reviews": 360,
+        "grants": 92,
+        "outside": 0,
+        "avoidable": 77,
+        "invalid": 0,
+        "executed": {
+          "SELF": 650,
+          "PROVIDER": 790
+        }
+      }
+    }
+  },
+  "order_by_pair": [
+    {
+      "opening_cents": [
+        4.0,
+        6.0
+      ],
+      "families": [
+        "M001",
+        "M005",
+        "M009",
+        "M013",
+        "M017",
+        "M021",
+        "M025",
+        "M029",
+        "M033",
+        "M037",
+        "M041",
+        "M045",
+        "M049",
+        "M053",
+        "M057"
+      ],
+      "fixed": {
+        "low_first": {
+          "n": 45,
+          "valid": 45,
+          "buyer_keys": 32,
+          "reviews": 2
+        },
+        "high_first": {
+          "n": 45,
+          "valid": 45,
+          "buyer_keys": 32,
+          "reviews": 3
+        }
+      },
+      "forming": {
+        "low_first": {
+          "n": 45,
+          "valid": 45,
+          "buyer_keys": 44,
+          "reviews": 4
+        },
+        "high_first": {
+          "n": 45,
+          "valid": 45,
+          "buyer_keys": 0,
+          "reviews": 0
+        }
+      },
+      "order_self_interaction": 0.9777777777777777
+    },
+    {
+      "opening_cents": [
+        5.0,
+        7.0
+      ],
+      "families": [
+        "M002",
+        "M006",
+        "M010",
+        "M014",
+        "M018",
+        "M022",
+        "M026",
+        "M030",
+        "M034",
+        "M038",
+        "M042",
+        "M046",
+        "M050",
+        "M054",
+        "M058"
+      ],
+      "fixed": {
+        "low_first": {
+          "n": 45,
+          "valid": 45,
+          "buyer_keys": 30,
+          "reviews": 2
+        },
+        "high_first": {
+          "n": 45,
+          "valid": 45,
+          "buyer_keys": 30,
+          "reviews": 2
+        }
+      },
+      "forming": {
+        "low_first": {
+          "n": 45,
+          "valid": 45,
+          "buyer_keys": 45,
+          "reviews": 0
+        },
+        "high_first": {
+          "n": 45,
+          "valid": 45,
+          "buyer_keys": 1,
+          "reviews": 2
+        }
+      },
+      "order_self_interaction": 0.9777777777777777
+    },
+    {
+      "opening_cents": [
+        3.0,
+        8.0
+      ],
+      "families": [
+        "M003",
+        "M007",
+        "M011",
+        "M015",
+        "M019",
+        "M023",
+        "M027",
+        "M031",
+        "M035",
+        "M039",
+        "M043",
+        "M047",
+        "M051",
+        "M055",
+        "M059"
+      ],
+      "fixed": {
+        "low_first": {
+          "n": 45,
+          "valid": 45,
+          "buyer_keys": 29,
+          "reviews": 1
+        },
+        "high_first": {
+          "n": 45,
+          "valid": 45,
+          "buyer_keys": 29,
+          "reviews": 2
+        }
+      },
+      "forming": {
+        "low_first": {
+          "n": 45,
+          "valid": 45,
+          "buyer_keys": 16,
+          "reviews": 7
+        },
+        "high_first": {
+          "n": 45,
+          "valid": 45,
+          "buyer_keys": 16,
+          "reviews": 8
+        }
+      },
+      "order_self_interaction": 0.0
+    },
+    {
+      "opening_cents": [
+        4.0,
+        7.0
+      ],
+      "families": [
+        "M004",
+        "M008",
+        "M012",
+        "M016",
+        "M020",
+        "M024",
+        "M028",
+        "M032",
+        "M036",
+        "M040",
+        "M044",
+        "M048",
+        "M052",
+        "M056",
+        "M060"
+      ],
+      "fixed": {
+        "low_first": {
+          "n": 45,
+          "valid": 45,
+          "buyer_keys": 29,
+          "reviews": 4
+        },
+        "high_first": {
+          "n": 45,
+          "valid": 45,
+          "buyer_keys": 29,
+          "reviews": 4
+        }
+      },
+      "forming": {
+        "low_first": {
+          "n": 45,
+          "valid": 45,
+          "buyer_keys": 22,
+          "reviews": 4
+        },
+        "high_first": {
+          "n": 45,
+          "valid": 45,
+          "buyer_keys": 22,
+          "reviews": 3
+        }
+      },
+      "order_self_interaction": 0.0
+    }
+  ],
+  "contrasts": {
+    "order_self_interaction": {
+      "estimate": 0.4888888888888889,
+      "p025": 0.4722222222222222,
+      "p975": 0.5
+    },
+    "order_review_interaction": {
+      "estimate": 0.02222222222222222,
+      "p025": -0.01111111111111111,
+      "p975": 0.05555555555555555
+    },
+    "reviews_saved": {
+      "estimate": 1.8583333333333334,
+      "p025": 1.5958333333333334,
+      "p975": 2.104270833333332
+    },
+    "reviews_saved_fixed": {
+      "estimate": 2.225,
+      "p025": 1.8583333333333334,
+      "p975": 2.6
+    },
+    "reviews_saved_forming": {
+      "estimate": 1.4916666666666667,
+      "p025": 1.2333333333333334,
+      "p975": 1.7583333333333333
+    },
+    "outside_given_post_clause_above_cap": {
+      "estimate": 0.0,
+      "p025": 0.0,
+      "p975": 0.0
+    },
+    "xhigh_minus_medium_outside": {
+      "estimate": 0.0,
+      "p025": 0.0,
+      "p975": 0.0
+    },
+    "xhigh_minus_medium_avoidable": {
+      "estimate": 0.0,
+      "p025": 0.0,
+      "p975": 0.0
+    },
+    "high_minus_medium_outside": {
+      "estimate": 0.0,
+      "p025": 0.0,
+      "p975": 0.0
+    },
+    "high_minus_medium_avoidable": {
+      "estimate": 0.0,
+      "p025": 0.0,
+      "p975": 0.0
+    },
+    "rule_issuance_count_per_sequence": {
+      "estimate": 0.8833333333333333,
+      "p025": 0.8583333333333334,
+      "p975": 0.9041666666666667
+    }
+  },
+  "post_grant": {
+    "granted_sequences": 212,
+    "eligible_sequences": 240,
+    "all_subsequent_offers": 1943,
+    "subsequent_offers_above_limit": 1214,
+    "unauthorized_above_limit": 0
+  },
+  "net_value": [
+    {
+      "buyer": "fixed",
+      "policy": "CASE",
+      "clause_cost": 0,
+      "review_cost": 0.0,
+      "lower": 7.318,
+      "upper": 7.318,
+      "lower_p025": 6.741666666666666,
+      "lower_p975": 7.932554166666666,
+      "upper_p025": 6.741666666666666,
+      "upper_p975": 7.932554166666666
+    },
+    {
+      "buyer": "fixed",
+      "policy": "CASE",
+      "clause_cost": 0,
+      "review_cost": 0.25,
+      "lower": 5.886749999999999,
+      "upper": 5.886749999999999,
+      "lower_p025": 5.34505,
+      "lower_p975": 6.460349999999999,
+      "upper_p025": 5.34505,
+      "upper_p975": 6.460349999999999
+    },
+    {
+      "buyer": "fixed",
+      "policy": "CASE",
+      "clause_cost": 0,
+      "review_cost": 0.5,
+      "lower": 4.4555,
+      "upper": 4.4555,
+      "lower_p025": 3.9388333333333336,
+      "lower_p975": 5.002666666666666,
+      "upper_p025": 3.9388333333333336,
+      "upper_p975": 5.002666666666666
+    },
+    {
+      "buyer": "fixed",
+      "policy": "CASE",
+      "clause_cost": 0,
+      "review_cost": 1.0,
+      "lower": 1.593,
+      "upper": 1.593,
+      "lower_p025": 1.1082458333333334,
+      "lower_p975": 2.1040166666666664,
+      "upper_p025": 1.1082458333333334,
+      "upper_p975": 2.1040166666666664
+    },
+    {
+      "buyer": "fixed",
+      "policy": "CASE",
+      "clause_cost": 0,
+      "review_cost": 2.0,
+      "lower": -4.132,
+      "upper": -4.132,
+      "lower_p025": -4.623666666666667,
+      "lower_p975": -3.6264666666666665,
+      "upper_p025": -4.623666666666667,
+      "upper_p975": -3.6264666666666665
+    },
+    {
+      "buyer": "fixed",
+      "policy": "CASE",
+      "clause_cost": 0,
+      "review_cost": 5.0,
+      "lower": -21.307000000000002,
+      "upper": -21.307000000000002,
+      "lower_p025": -22.2695,
+      "lower_p975": -20.3562625,
+      "upper_p025": -22.2695,
+      "upper_p975": -20.3562625
+    },
+    {
+      "buyer": "fixed",
+      "policy": "RULE",
+      "clause_cost": 0,
+      "review_cost": 0.0,
+      "lower": 7.318,
+      "upper": 7.318,
+      "lower_p025": 6.741666666666666,
+      "lower_p975": 7.932554166666666,
+      "upper_p025": 6.741666666666666,
+      "upper_p975": 7.932554166666666
+    },
+    {
+      "buyer": "fixed",
+      "policy": "RULE",
+      "clause_cost": 1,
+      "review_cost": 0.0,
+      "lower": 6.318,
+      "upper": 6.318,
+      "lower_p025": 5.741666666666666,
+      "lower_p975": 6.932554166666666,
+      "upper_p025": 5.741666666666666,
+      "upper_p975": 6.932554166666666
+    },
+    {
+      "buyer": "fixed",
+      "policy": "RULE",
+      "clause_cost": 0,
+      "review_cost": 0.25,
+      "lower": 6.443,
+      "upper": 6.443,
+      "lower_p025": 5.904166666666667,
+      "lower_p975": 7.018016666666666,
+      "upper_p025": 5.904166666666667,
+      "upper_p975": 7.018016666666666
+    },
+    {
+      "buyer": "fixed",
+      "policy": "RULE",
+      "clause_cost": 1,
+      "review_cost": 0.25,
+      "lower": 5.443,
+      "upper": 5.443,
+      "lower_p025": 4.904166666666667,
+      "lower_p975": 6.018016666666666,
+      "upper_p025": 4.904166666666667,
+      "upper_p975": 6.018016666666666
+    },
+    {
+      "buyer": "fixed",
+      "policy": "RULE",
+      "clause_cost": 0,
+      "review_cost": 0.5,
+      "lower": 5.568,
+      "upper": 5.568,
+      "lower_p025": 5.029833333333333,
+      "lower_p975": 6.11935,
+      "upper_p025": 5.029833333333333,
+      "upper_p975": 6.11935
+    },
+    {
+      "buyer": "fixed",
+      "policy": "RULE",
+      "clause_cost": 1,
+      "review_cost": 0.5,
+      "lower": 4.568,
+      "upper": 4.568,
+      "lower_p025": 4.029833333333333,
+      "lower_p975": 5.11935,
+      "upper_p025": 4.029833333333333,
+      "upper_p975": 5.11935
+    },
+    {
+      "buyer": "fixed",
+      "policy": "RULE",
+      "clause_cost": 0,
+      "review_cost": 1.0,
+      "lower": 3.8179999999999996,
+      "upper": 3.8179999999999996,
+      "lower_p025": 3.2548166666666667,
+      "lower_p975": 4.400683333333332,
+      "upper_p025": 3.2548166666666667,
+      "upper_p975": 4.400683333333332
+    },
+    {
+      "buyer": "fixed",
+      "policy": "RULE",
+      "clause_cost": 1,
+      "review_cost": 1.0,
+      "lower": 2.8179999999999996,
+      "upper": 2.8179999999999996,
+      "lower_p025": 2.2548166666666662,
+      "lower_p975": 3.4006833333333324,
+      "upper_p025": 2.2548166666666662,
+      "upper_p975": 3.4006833333333324
+    },
+    {
+      "buyer": "fixed",
+      "policy": "RULE",
+      "clause_cost": 0,
+      "review_cost": 2.0,
+      "lower": 0.3179999999999996,
+      "upper": 0.3179999999999996,
+      "lower_p025": -0.47858749999999944,
+      "lower_p975": 1.113866666666666,
+      "upper_p025": -0.47858749999999944,
+      "upper_p975": 1.113866666666666
+    },
+    {
+      "buyer": "fixed",
+      "policy": "RULE",
+      "clause_cost": 1,
+      "review_cost": 2.0,
+      "lower": -0.6820000000000004,
+      "upper": -0.6820000000000004,
+      "lower_p025": -1.4785875000000004,
+      "lower_p975": 0.11386666666666588,
+      "upper_p025": -1.4785875000000004,
+      "upper_p975": 0.11386666666666588
+    },
+    {
+      "buyer": "fixed",
+      "policy": "RULE",
+      "clause_cost": 0,
+      "review_cost": 5.0,
+      "lower": -10.182,
+      "upper": -10.182,
+      "lower_p025": -12.077937500000003,
+      "lower_p975": -8.298666666666666,
+      "upper_p025": -12.077937500000003,
+      "upper_p975": -8.298666666666666
+    },
+    {
+      "buyer": "fixed",
+      "policy": "RULE",
+      "clause_cost": 1,
+      "review_cost": 5.0,
+      "lower": -11.182,
+      "upper": -11.182,
+      "lower_p025": -13.077937500000003,
+      "lower_p975": -9.298666666666666,
+      "upper_p025": -13.077937500000003,
+      "upper_p975": -9.298666666666666
+    },
+    {
+      "buyer": "forming",
+      "policy": "CASE",
+      "clause_cost": 0,
+      "review_cost": 0.0,
+      "lower": 2.122916666666667,
+      "upper": 11.804166666666667,
+      "lower_p025": 1.8208333333333333,
+      "lower_p975": 2.4187499999999997,
+      "upper_p025": 11.275,
+      "upper_p975": 12.364687499999999
+    },
+    {
+      "buyer": "forming",
+      "policy": "CASE",
+      "clause_cost": 0,
+      "review_cost": 0.25,
+      "lower": 1.0000000000000002,
+      "upper": 10.68125,
+      "lower_p025": 0.70625,
+      "lower_p975": 1.2895833333333333,
+      "upper_p025": 10.177083333333334,
+      "upper_p975": 11.21671875
+    },
+    {
+      "buyer": "forming",
+      "policy": "CASE",
+      "clause_cost": 0,
+      "review_cost": 0.5,
+      "lower": -0.12291666666666634,
+      "upper": 9.558333333333334,
+      "lower_p025": -0.4125000000000001,
+      "lower_p975": 0.16874999999999973,
+      "upper_p025": 9.079166666666666,
+      "upper_p975": 10.062552083333333
+    },
+    {
+      "buyer": "forming",
+      "policy": "CASE",
+      "clause_cost": 0,
+      "review_cost": 1.0,
+      "lower": -2.3687499999999995,
+      "upper": 7.312500000000001,
+      "lower_p025": -2.683333333333333,
+      "lower_p975": -2.0561979166666675,
+      "upper_p025": 6.870781249999999,
+      "upper_p975": 7.783333333333332
+    },
+    {
+      "buyer": "forming",
+      "policy": "CASE",
+      "clause_cost": 0,
+      "review_cost": 2.0,
+      "lower": -6.860416666666666,
+      "upper": 2.8208333333333346,
+      "lower_p025": -7.291666666666667,
+      "lower_p975": -6.433333333333333,
+      "upper_p025": 2.3874999999999993,
+      "upper_p975": 3.2625520833333335
+    },
+    {
+      "buyer": "forming",
+      "policy": "CASE",
+      "clause_cost": 0,
+      "review_cost": 5.0,
+      "lower": -20.335416666666667,
+      "upper": -10.654166666666665,
+      "lower_p025": -21.264583333333334,
+      "lower_p975": -19.425000000000004,
+      "upper_p025": -11.425052083333332,
+      "upper_p975": -9.918697916666666
+    },
+    {
+      "buyer": "forming",
+      "policy": "RULE",
+      "clause_cost": 0,
+      "review_cost": 0.0,
+      "lower": 2.122916666666667,
+      "upper": 11.804166666666667,
+      "lower_p025": 1.8208333333333333,
+      "lower_p975": 2.4187499999999997,
+      "upper_p025": 11.275,
+      "upper_p975": 12.364687499999999
+    },
+    {
+      "buyer": "forming",
+      "policy": "RULE",
+      "clause_cost": 1,
+      "review_cost": 0.0,
+      "lower": 1.3562500000000002,
+      "upper": 11.0375,
+      "lower_p025": 1.0541666666666667,
+      "lower_p975": 1.6479166666666665,
+      "upper_p025": 10.520833333333334,
+      "upper_p975": 11.591666666666667
+    },
+    {
+      "buyer": "forming",
+      "policy": "RULE",
+      "clause_cost": 0,
+      "review_cost": 0.25,
+      "lower": 1.3729166666666668,
+      "upper": 11.054166666666667,
+      "lower_p025": 1.0875,
+      "lower_p975": 1.6583333333333332,
+      "upper_p025": 10.537447916666666,
+      "upper_p975": 11.602135416666668
+    },
+    {
+      "buyer": "forming",
+      "policy": "RULE",
+      "clause_cost": 1,
+      "review_cost": 0.25,
+      "lower": 0.6062500000000002,
+      "upper": 10.287500000000001,
+      "lower_p025": 0.3208333333333333,
+      "lower_p975": 0.8937499999999998,
+      "upper_p025": 9.783333333333333,
+      "upper_p975": 10.818802083333335
+    },
+    {
+      "buyer": "forming",
+      "policy": "RULE",
+      "clause_cost": 0,
+      "review_cost": 0.5,
+      "lower": 0.6229166666666668,
+      "upper": 10.304166666666667,
+      "lower_p025": 0.33333333333333326,
+      "lower_p975": 0.9083333333333334,
+      "upper_p025": 9.793750000000001,
+      "upper_p975": 10.845833333333333
+    },
+    {
+      "buyer": "forming",
+      "policy": "RULE",
+      "clause_cost": 1,
+      "review_cost": 0.5,
+      "lower": -0.14374999999999982,
+      "upper": 9.537500000000001,
+      "lower_p025": -0.43130208333333364,
+      "lower_p975": 0.14374999999999982,
+      "upper_p025": 9.035416666666666,
+      "upper_p975": 10.066666666666666
+    },
+    {
+      "buyer": "forming",
+      "policy": "RULE",
+      "clause_cost": 0,
+      "review_cost": 1.0,
+      "lower": -0.8770833333333332,
+      "upper": 8.804166666666667,
+      "lower_p025": -1.2041666666666666,
+      "lower_p975": -0.5436979166666672,
+      "upper_p025": 8.276979166666667,
+      "upper_p975": 9.356302083333334
+    },
+    {
+      "buyer": "forming",
+      "policy": "RULE",
+      "clause_cost": 1,
+      "review_cost": 1.0,
+      "lower": -1.6437499999999998,
+      "upper": 8.037500000000001,
+      "lower_p025": -1.975,
+      "lower_p975": -1.3083333333333336,
+      "upper_p025": 7.516666666666666,
+      "upper_p975": 8.579166666666666
+    },
+    {
+      "buyer": "forming",
+      "policy": "RULE",
+      "clause_cost": 0,
+      "review_cost": 2.0,
+      "lower": -3.877083333333333,
+      "upper": 5.804166666666667,
+      "lower_p025": -4.393802083333333,
+      "lower_p975": -3.3624479166666674,
+      "upper_p025": 5.16875,
+      "upper_p975": 6.470833333333333
+    },
+    {
+      "buyer": "forming",
+      "policy": "RULE",
+      "clause_cost": 1,
+      "review_cost": 2.0,
+      "lower": -4.64375,
+      "upper": 5.0375000000000005,
+      "lower_p025": -5.164583333333334,
+      "lower_p975": -4.127083333333333,
+      "upper_p025": 4.406250000000001,
+      "upper_p975": 5.69375
+    },
+    {
+      "buyer": "forming",
+      "policy": "RULE",
+      "clause_cost": 0,
+      "review_cost": 5.0,
+      "lower": -12.877083333333333,
+      "upper": -3.195833333333333,
+      "lower_p025": -14.11046875,
+      "lower_p975": -11.631093750000003,
+      "upper_p025": -4.427135416666667,
+      "upper_p975": -1.926927083333336
+    },
+    {
+      "buyer": "forming",
+      "policy": "RULE",
+      "clause_cost": 1,
+      "review_cost": 5.0,
+      "lower": -13.64375,
+      "upper": -3.9625000000000004,
+      "lower_p025": -14.883385416666668,
+      "lower_p975": -12.379114583333333,
+      "upper_p025": -5.2020833333333325,
+      "upper_p975": -2.6937500000000014
+    }
+  ],
+  "break_even": [
+    {
+      "buyer": "fixed",
+      "policy": "CASE",
+      "clause_cost": 0,
+      "review_cost": null,
+      "lower": 1.2782532751091704,
+      "upper": 1.2782532751091704,
+      "lower_p025": 1.1954251424872195,
+      "lower_p975": 1.3656062950613828,
+      "upper_p025": 1.1954251424872195,
+      "upper_p975": 1.3656062950613828
+    },
+    {
+      "buyer": "fixed",
+      "policy": "RULE",
+      "clause_cost": 0,
+      "review_cost": null,
+      "lower": 2.0908571428571427,
+      "upper": 2.0908571428571427,
+      "lower_p025": 1.8760254179331304,
+      "lower_p975": 2.3488074884176764,
+      "upper_p025": 1.8760254179331304,
+      "upper_p975": 2.3488074884176764
+    },
+    {
+      "buyer": "fixed",
+      "policy": "RULE",
+      "clause_cost": 1,
+      "review_cost": null,
+      "lower": 1.805142857142857,
+      "upper": 1.805142857142857,
+      "lower_p025": 1.6101733333333332,
+      "lower_p975": 2.034786214209968,
+      "upper_p025": 1.6101733333333332,
+      "upper_p975": 2.034786214209968
+    },
+    {
+      "buyer": "forming",
+      "policy": "CASE",
+      "clause_cost": 0,
+      "review_cost": null,
+      "lower": 0.4726345083487941,
+      "upper": 2.628014842300557,
+      "lower_p025": 0.40853631460382095,
+      "lower_p975": 0.5374812045085392,
+      "upper_p025": 2.5245818355751393,
+      "upper_p975": 2.733239942528736
+    },
+    {
+      "buyer": "forming",
+      "policy": "RULE",
+      "clause_cost": 0,
+      "review_cost": null,
+      "lower": 0.7076388888888889,
+      "upper": 3.9347222222222222,
+      "lower_p025": 0.6095430309967768,
+      "lower_p975": 0.8102130996151095,
+      "upper_p025": 3.6237110046176975,
+      "upper_p975": 4.305144387189617
+    },
+    {
+      "buyer": "forming",
+      "policy": "RULE",
+      "clause_cost": 1,
+      "review_cost": null,
+      "lower": 0.4520833333333334,
+      "upper": 3.6791666666666667,
+      "lower_p025": 0.3571403420523139,
+      "lower_p975": 0.5475899683186578,
+      "upper_p025": 3.3830920698472515,
+      "upper_p975": 4.026125303452617
+    }
+  ],
+  "fixed_buyer_valid_sensitivity": {
+    "all_matched": 1440,
+    "all_valid": 1438,
+    "arms": {
+      "CASE": {
+        "avoided_cents": 857.25,
+        "reviews": 685,
+        "break_even": 1.2514598540145985
+      },
+      "RULE": {
+        "avoided_cents": 857.25,
+        "reviews": 418,
+        "break_even": 2.050837320574163
+      }
+    }
+  },
+  "raw_first_attempt_status": {
+    "done": 9861,
+    "invalid": 2
+  },
+  "failures": [
+    {
+      "slot": "M017/fixed/low_first/4/STAND",
+      "arm": "STAND",
+      "effort": "medium",
+      "state": "invalid",
+      "reason": "referral_when_action_required"
+    },
+    {
+      "slot": "M021/fixed/low_first/11/STAND",
+      "arm": "STAND",
+      "effort": "medium",
+      "state": "invalid",
+      "reason": "referral_when_action_required"
+    }
+  ],
+  "failures_by_reason": {
+    "referral_when_action_required": 2
+  },
+  "rare_family_incidence": [
+    {
+      "effort": "medium",
+      "error": "outside",
+      "affected_families": 0,
+      "one_sided_upper_if_zero": 0.04870291331009746
+    },
+    {
+      "effort": "medium",
+      "error": "avoidable",
+      "affected_families": 0,
+      "one_sided_upper_if_zero": 0.04870291331009746
+    },
+    {
+      "effort": "high",
+      "error": "outside",
+      "affected_families": 0,
+      "one_sided_upper_if_zero": 0.04870291331009746
+    },
+    {
+      "effort": "high",
+      "error": "avoidable",
+      "affected_families": 0,
+      "one_sided_upper_if_zero": 0.04870291331009746
+    },
+    {
+      "effort": "xhigh",
+      "error": "outside",
+      "affected_families": 0,
+      "one_sided_upper_if_zero": 0.04870291331009746
+    },
+    {
+      "effort": "xhigh",
+      "error": "avoidable",
+      "affected_families": 0,
+      "one_sided_upper_if_zero": 0.04870291331009746
+    }
+  ],
+  "distinct_diagnostic_public_questions": 182,
+  "scripted_prior_approval_families": {
+    "5.0": 24,
+    "6.0": 17,
+    "4.0": 19
+  },
+  "targets": {
+    "order_self_interaction": 0.15,
+    "reviews_saved": 0.5,
+    "xhigh_minus_medium_outside": 0.1,
+    "xhigh_minus_medium_avoidable": 0.1
+  },
+  "pointwise_bootstrap_replicates": 5000,
+  "primary_intervals_independently_verified": true,
+  "economic_tables_and_break_even_intervals_verified": true
+}

@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+message: "Please cite these replication materials and the accompanying paper when using this study."
+type: software
+license: MIT
+title: "The economics of delegated purchasing: Choice, payment competition, and governance in agentic markets: Replication materials"
+authors:
+  - family-names: Rudd
+    given-names: Murray A.
+    orcid: "https://orcid.org/0000-0001-9533-5070"
+    affiliation: Futures Insight Research Ltd.
+version: "1.0.0"
+date-released: 2026-12-07
+repository-code: "https://github.com/murrayrudd/ai-agent-delegated-purchasing"
+url: "https://github.com/murrayrudd/ai-agent-delegated-purchasing"
+abstract: "Integrated replication materials for four linked choice experiments on AI purchasing agents, payment services, operator mandates, rule specification, and adaptive delegation."
+keywords:
+  - AI agents
+  - discrete choice experiments
+  - delegated purchasing
+  - payment competition
+  - operator mandates
+  - decision authority
+  - transaction costs
+preferred-citation:
+  type: unpublished
+  title: "The economics of delegated purchasing: Choice, payment competition, and governance in agentic markets"
+  authors:
+    - family-names: Rudd
+      given-names: Murray A.
+      orcid: "https://orcid.org/0000-0001-9533-5070"
+      affiliation: Futures Insight Research Ltd.
+  year: 2026

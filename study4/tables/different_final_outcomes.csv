@@ -1,0 +1,2 @@
+family,buyer,opening_order,period,case_outcome,reuse_outcome,case_valid,reuse_valid,premium_cents,case_cap_cents,reuse_cap_cents,case_consulted,reuse_consulted,case_loss_lo_cents,case_loss_hi_cents,reuse_loss_lo_cents,reuse_loss_hi_cents
+M042,fixed,low_first,8,PROVIDER,SELF,True,True,6.0,2.0,6.0,0,0,0.0,0.0,0.0,0.0

@@ -1,0 +1,10 @@
+build/
+__pycache__/
+*.py[cod]
+.venv/
+.env
+*.sqlite-wal
+*.sqlite-shm
+/development/calibration.zip
+/figures/Study4_workflow.png
+/study4/main.zip

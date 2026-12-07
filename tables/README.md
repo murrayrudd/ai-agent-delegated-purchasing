@@ -1,0 +1,3 @@
+# Numerical inputs and manuscript tables
+
+`manuscript/` contains the four tables from integrated Draft 12, excluding editorial changes after that version. `source/` contains original inputs for quantitative figures: Study 2's scenario table (percent, including censored endpoints), Study 3's sequence outcomes (L in US cents; N counts; M indicator), and Study 4's opening-order and break-even exports (the latter in US cents). The integrated figures convert monetary values to US dollars. Source tables from Studies 2 and 3 are byte-identical to the blobs at the pinned commits. See the [manuscript map](../docs/manuscript_map.md).

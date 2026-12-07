@@ -1,0 +1,9 @@
+Measure,Study 1,Study 2,Study 3,Study 4
+Distinct model requests,"1,280","1,602","8,695","9,863"
+Scheduled outcomes¹,"1,280","1,602","11,520","10,800"
+Valid model responses,"1,280","1,597","8,690","9,861"
+Failed or invalid requests,0,5,5,2
+Valid response rate,100%,99.7%,99.9%,99.98%
+Exact repeat agreement,192/192,138/144,—,—
+Held-out prediction accuracy,90.2–91.0%,87.5–100%,—,—
+Additional checks,0/32 label swaps; 1/32 column reversals,55/572 order disagreements; 18/18 fee controls,"2,303/2,303 valid advance-rule choices optimal",480/480 matched scripted cases agree across reasoning settings

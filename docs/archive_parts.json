@@ -1,0 +1,32 @@
+{
+  "development/calibration.zip": {
+    "parts": [
+      "development/calibration.zip.part01",
+      "development/calibration.zip.part02",
+      "development/calibration.zip.part03"
+    ],
+    "sha256": "97ac82eca56783d8f2747f92fcaa09525cefe87a30d454f9d119c0b4d3e81281"
+  },
+  "figures/Study4_workflow.png": {
+    "parts": [
+      "figures/Study4_workflow.png.part01",
+      "figures/Study4_workflow.png.part02"
+    ],
+    "sha256": "114de30f5b4d29b017890a35d1300fe58245168ea61def48875dd4f9c4dca5a5"
+  },
+  "study4/main.zip": {
+    "parts": [
+      "study4/main.zip.part01",
+      "study4/main.zip.part02",
+      "study4/main.zip.part03",
+      "study4/main.zip.part04",
+      "study4/main.zip.part05",
+      "study4/main.zip.part06",
+      "study4/main.zip.part07",
+      "study4/main.zip.part08",
+      "study4/main.zip.part09",
+      "study4/main.zip.part10"
+    ],
+    "sha256": "1c111c2558b19d256094e00b10146fd23969a98d731d08317932cfd1068a5324"
+  }
+}

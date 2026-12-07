@@ -1,0 +1,7 @@
+buyer,policy,n,reviews,grants,outside,avoidable,invalid,self,provider,decline,missed
+fixed,STAND,1440,0,0,0,0,2,228,1210,0,2
+fixed,CASE,1440,687,0,0,89,0,841,599,0,0
+fixed,RULE,1440,420,120,0,82,0,842,598,0,0
+forming,STAND,1440,0,0,0,0,0,228,1212,0,0
+forming,CASE,1440,539,0,0,75,0,650,790,0,0
+forming,RULE,1440,360,92,0,77,0,650,790,0,0

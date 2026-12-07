@@ -1,0 +1,11 @@
+Arrangement,Current purchase,Referral,Guidance for later purchases
+Study 3,,,
+Full operator approval,Operator decides,All reviewed,No rule
+Mandate-only delegation,Agent decides,No,Original mandate
+Case ruling,Agent acts or operator rules,Yes,Original mandate; ruling expires
+Reusable rule,Agent acts or operator rules,Yes,Numerical valuation added on first qualifying referral
+Advance rule,Agent decides,No,Same numerical valuation supplied before purchase 1
+Study 4,,,
+Standing mandate,Agent decides within limit,No,Original $0.02 premium limit
+Case ruling,Agent acts or operator rules,Yes,Ruling history retained; limit unchanged
+Reusable permission,Agent acts or operator rules,Yes,Ruling history retained; one explicit extension to approved premium

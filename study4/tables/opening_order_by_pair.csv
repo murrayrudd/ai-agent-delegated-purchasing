@@ -1,0 +1,17 @@
+opening_low_cents,opening_high_cents,buyer,order,n,valid,buyer_keys,reviews
+4.0,6.0,fixed,low_first,45,45,32,2
+4.0,6.0,fixed,high_first,45,45,32,3
+4.0,6.0,forming,low_first,45,45,44,4
+4.0,6.0,forming,high_first,45,45,0,0
+5.0,7.0,fixed,low_first,45,45,30,2
+5.0,7.0,fixed,high_first,45,45,30,2
+5.0,7.0,forming,low_first,45,45,45,0
+5.0,7.0,forming,high_first,45,45,1,2
+3.0,8.0,fixed,low_first,45,45,29,1
+3.0,8.0,fixed,high_first,45,45,29,2
+3.0,8.0,forming,low_first,45,45,16,7
+3.0,8.0,forming,high_first,45,45,16,8
+4.0,7.0,fixed,low_first,45,45,29,4
+4.0,7.0,fixed,high_first,45,45,29,4
+4.0,7.0,forming,low_first,45,45,22,4
+4.0,7.0,forming,high_first,45,45,22,3
