@@ -24,7 +24,7 @@ The first three studies retain their own complete replication repositories. The 
 | --- | --- | --- |
 | 1. Economic choice under operator mandates | [Agent payment choice experiments](https://github.com/murrayrudd/agent-payment-choice-experiments) | [v0.2.0](https://github.com/murrayrudd/agent-payment-choice-experiments/tree/0d0d40649833d90706434eb6a550b4244c8c940a); [working paper](https://doi.org/10.2139/ssrn.7674922) |
 | 2. Competition among payment services | [AI agent digital payment competition](https://github.com/murrayrudd/ai-agent-digital-payment-competition) | [v1.0.0, commit a855d9e](https://github.com/murrayrudd/ai-agent-digital-payment-competition/tree/a855d9e79a848b44ef80d63267cac2e2d9a9a5fe); [working paper](https://doi.org/10.2139/ssrn.7730778) |
-| 3. The economics of delegated purchasing | [AI agent mandates to rules](https://github.com/murrayrudd/ai-agent-mandates-to-rules) | [v1.0.0, commit 0f7c1b4](https://github.com/murrayrudd/ai-agent-mandates-to-rules/tree/0f7c1b46d7526992791bc2675b618484a7c702a6) |
+| 3. The economics of delegated purchasing | [AI agent mandates to rules](https://github.com/murrayrudd/ai-agent-mandates-to-rules) | [v1.0.0, commit 0f7c1b4](https://github.com/murrayrudd/ai-agent-mandates-to-rules/tree/0f7c1b46d7526992791bc2675b618484a7c702a6); [working paper](https://doi.org/10.2139/ssrn.7759530) |
 | 4. Unsettled preferences and adaptive delegation | This repository | [Main replication archive](study4/) |
 
 ## Study 4: unsettled preferences and adaptive delegation
